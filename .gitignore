@@ -1,0 +1,30 @@
+        # === BACKEND IGNORES ===
+# Python Virtual Environments
+.venv/
+backend/myenv/
+backend/__pycache__/
+*.pyc
+
+# Environment variables (Isme aapki passwords/API keys hoti hain, kabhi upload mat karna)
+backend/.env
+.env
+
+# === FRONTEND IGNORES ===
+# Next.js build output
+frontend/.next/
+frontend/out/
+
+# Dependencies (Node modules ko upload nahi kiya jata)
+frontend/node_modules/
+node_modules/
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS specific files
+.DS_Store
+Thumbs.db
